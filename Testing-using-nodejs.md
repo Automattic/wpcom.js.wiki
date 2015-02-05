@@ -17,11 +17,5 @@ To run tests, you should create a `fixture.json` data file. You can make a copy 
 To select specific test use
 
 ```cli
-> make test <test-selector>
-```
-
-Keep in mind `<text-selector>` is a RegExp. For instance to run `delete tag` test toy could make:
-
-```cli
-> make test ^site\.tag\.delete
+> make test wpcom.site.post.comment
 ```
